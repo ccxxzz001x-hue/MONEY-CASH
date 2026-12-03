@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <title>MONEY CASH</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="coin">＄</span><div><b>MONEY CASH</b><small>اكسب المكافآت بذكاء</small></div></div>
+    <button class="avatar" aria-label="الحساب">MC</button>
+  </header>
+
+  <main>
+    <section class="balance panel">
+      <p>رصيدك التجريبي</p>
+      <div class="amount"><span>$</span><strong id="balance">0.00</strong></div>
+      <small>هذا رصيد تجريبي للواجهة، وليس مالاً قابلاً للسحب.</small>
+      <div class="balance-actions">
+        <button class="btn gold" data-go="withdraw">طلب سحب تجريبي</button>
+        <button class="btn ghost" data-go="history">سجل العمليات</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>طرق جمع المكافآت</h2><span>ابدأ الآن</span></div>
+      <div class="tiles">
+        <button class="tile" data-go="ads"><i>▶</i><b>المهام والإعلانات</b><small>مهام متاحة حسب الشروط</small></button>
+        <button class="tile" data-go="invite"><i>♧</i><b>دعوة الأصدقاء</b><small>شارك رابط دعوتك</small></button>
+        <button class="tile" data-go="daily"><i>🎁</i><b>المكافأة اليومية</b><small>مكافأة تجريبية يومية</small></button>
+        <button class="tile" data-go="rewards"><i>★</i><b>المكافآت</b><small>استبدال عند توفر الجوائز</small></button>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="section-title"><h2>طرق السحب</h2><span class="tag">طلب يدوي</span></div>
+      <div class="methods">
+        <div><b>Binance USDT</b><small>بعد تفعيل الخدمة والتحقق</small></div>
+        <div><b>PayPal</b><small>بعد تفعيل الخدمة والتحقق</small></div>
+        <div><b>BaridiMob</b><small>بعد تفعيل الخدمة والتحقق</small></div>
+      </div>
+      <p class="notice">السحب غير مفعّل في هذه النسخة. لا تدخل بيانات الدفع أو كلمات المرور هنا.</p>
+    </section>
+  </main>
+
+  <nav class="bottom">
+    <button class="active" data-go="home">⌂<small>الرئيسية</small></button>
+    <button data-go="ads">▶<small>المهام</small></button>
+    <button data-go="invite">♧<small>الأصدقاء</small></button>
+    <button data-go="withdraw">＄<small>السحب</small></button>
+  </nav>
+
+  <dialog id="modal">
+    <div class="modal-head"><b id="modal-title">MONEY CASH</b><button id="close" aria-label="إغلاق">✕</button></div>
+    <div id="modal-body"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
